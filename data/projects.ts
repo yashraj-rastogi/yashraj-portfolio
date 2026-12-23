@@ -46,7 +46,7 @@ export const projects: Project[] = [
     badge: "Razorpay AI Buildathon · AI Revenue Recovery Track",
     // TODO: https://revgaurd.vercel.app/ currently returns 404; replace once redeployed
     liveDemo: "https://revgaurd.vercel.app/",
-    github: "https://github.com/yashraj-rastogi/RazorPayHackathon",
+    github: "https://github.com/yashraj-rastogi/RevGaurd",
     image: "/images/projects/revguard.png",
     video: "/videos/projects/revguard.mp4",
     accentColor: "#D4873A",
